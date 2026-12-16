@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_dark">#FF0F0D15</color>
+    <color name="surface_dark">#FF191625</color>
+    <color name="surface_variant_dark">#FF231F33</color>
+    <color name="divider_dark">#FF2C2640</color>
+
+    <color name="purple_primary">#FFA855F7</color>
+    <color name="purple_primary_soft">#FFC084FC</color>
+    <color name="purple_container">#FF3B1D5E</color>
+    <color name="purple_stroke">#FF4C2882</color>
+
+    <color name="text_primary">#FFF5F3FF</color>
+    <color name="text_secondary">#FFB8B0CC</color>
+
+    <color name="price_low">#FF4ADE80</color>
+    <color name="price_medium">#FFFBBF24</color>
+    <color name="price_high">#FFF87171</color>
+</resources>

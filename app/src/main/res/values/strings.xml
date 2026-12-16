@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">API Rest</string>
+
+    <string name="hub_title">API Rest</string>
+    <string name="hub_subtitle">Selecciona una eina per començar</string>
+
+    <string name="menu_electricity_title">Preus de la llum</string>
+    <string name="menu_electricity_desc">Consulta el preu de l\'electricitat per hora d\'avui amb desat local.</string>
+
+    <string name="menu_posts_title">Publicacions</string>
+    <string name="menu_posts_desc">Llista de les 50 primeres publicacions i lectura del contingut.</string>
+
+    <string name="menu_zip_title">Cercador de poblacions</string>
+    <string name="menu_zip_desc">Cerca per codi postal o localitat catalana i obre la ubicació a Maps.</string>
+
+    <string name="menu_photos_title">Galeria de fotos</string>
+    <string name="menu_photos_desc">Llista d\'imatges carregades per URL amb vista prèvia ampliada.</string>
+
+    <string name="error_http">Error HTTP: %1$d</string>
+    <string name="error_network">Error de connexió: %1$s</string>
+
+    <string name="photo_title_format">#%1$d - %2$s</string>
+    <string name="photo_thumbnail_desc">Miniatura de la foto</string>
+    <string name="photo_preview_desc">Imatge completa de la foto</string>
+    <string name="open_in_browser">Obrir URL</string>
+
+    <string name="zip_mode_cp">Per Codi Postal (ES)</string>
+    <string name="zip_mode_city">Per Localitat (Catalunya)</string>
+    <string name="zip_hint_cp">Introdueix un CP (ex: 08201)</string>
+    <string name="zip_hint_city">Nom o literal (ex: joan)</string>
+    <string name="zip_search">Cercar</string>
+    <string name="zip_empty_initial">Introdueix una cerca per obtenir poblacions i obrir-les a Google Maps.</string>
+    <string name="zip_no_results">No s\'han trobat poblacions per aquesta cerca.</string>
+    <string name="zip_error_empty">Aquest camp no pot estar buit</string>
+    <string name="zip_error_cp_format">El codi postal espanyol ha de tenir 5 dígits</string>
+    <string name="zip_item_format">%1$s — CP: %2$s (%3$s)</string>
+    <string name="zip_no_coordinates">Aquesta població no té coordenades disponibles.</string>
+    <string name="zip_no_maps_app">No s\'ha trobat cap aplicació de mapes ni navegador.</string>
+
+    <string name="electricity_loading_api">Carregant preus des de l\'API del Ministeri…</string>
+    <string name="electricity_source_db">Origen: BBDD local (SQLite) — dades del dia ja desades</string>
+    <string name="electricity_source_api">Origen: API del Ministeri (ESIOS) — BBDD i preferències actualitzades</string>
+    <string name="electricity_dates_format">Data dispositiu: %1$s | Darrera lectura (Prefs): %2$s</string>
+    <string name="electricity_never">Cap</string>
+    <string name="electricity_refresh_btn">Esborrar cau i re-llegir API</string>
+    <string name="electricity_hour_format">Franja %1$s h</string>
+    <string name="electricity_empty_api">L\'API no ha retornat preus per aquesta data.</string>
+</resources>
